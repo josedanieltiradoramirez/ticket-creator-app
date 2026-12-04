@@ -31,6 +31,18 @@ The project started from a real workflow: taking support calls and needing faste
 - Queue organization and routing
 - JWT authentication with protected routes
 
+## Screenshots
+ 
+![Ticket Creator screenshot 1](docs/Captura%20de%20pantalla%202026-12-04%20121350.png)
+ 
+![Ticket Creator screenshot 2](docs/Captura%20de%20pantalla%202026-12-04%20121413.png)
+ 
+![Ticket Creator screenshot 3](docs/Captura%20de%20pantalla%202026-12-04%20121458.png)
+ 
+![Ticket Creator screenshot 4](docs/Captura%20de%20pantalla%202026-12-04%20122551.png)
+ 
+![Ticket Creator screenshot 5](docs/Captura%20de%20pantalla%202026-11-05%20120615.png)
+
 ## How the pieces connect
 
 The core of the system is its relationships: issue types, tools, troubleshooting templates, forms, knowledge base entries and notes, tickets, and queues are linked through foreign keys. Information is maintained in one place and reused across resources instead of duplicated, so the relevant knowledge appears based on the issue being handled.
