@@ -104,12 +104,9 @@ uvicorn app.main:app --reload
 
 The app will be available at `http://127.0.0.1:8000`. With `ENABLE_API_DOCS=true`, the interactive API documentation is available at `http://127.0.0.1:8000/docs`.
 
-<!-- TODO: if the project has tests, add:
-## Running Tests
-```bash
-pytest
-```
--->
+## Deployment
+
+The live demo runs on Render with a Neon PostgreSQL database. See [RENDER_DEPLOYMENT.md](RENDER_DEPLOYMENT.md) for deployment notes.
 
 ## Roadmap
 
